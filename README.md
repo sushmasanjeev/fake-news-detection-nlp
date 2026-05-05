@@ -31,5 +31,3 @@ This project classifies news articles as Fake or Real using NLP techniques.
 2. Upload dataset
 3. Run all cells
 
-## 📷 Output
-(Add screenshots here)
